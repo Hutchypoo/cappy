@@ -180,17 +180,17 @@
       </div>
     </section>
 
-    <!-- CONTACT -->
+    <!-- ORDER -->
     <section id="contact" class="section">
       <div class="container narrow">
         <div class="section-head">
-          <h2>Get in touch</h2>
-          <p>Custom orders, wholesale, or just saying hi — drop us a line.</p>
+          <h2>Place your order</h2>
+          <p>Every fidget is $6. Fill this out and we'll confirm your order and shipping by email.</p>
         </div>
         <form class="contact-form" action="https://formspree.io/f/your-id-here" method="POST">
           <div class="form-row">
             <label>
-              Name
+              Your name
               <input type="text" name="name" required autocomplete="name" />
             </label>
             <label>
@@ -198,12 +198,59 @@
               <input type="email" name="email" required autocomplete="email" />
             </label>
           </div>
+
+          <div class="form-row">
+            <label>
+              Which fidget?
+              <select name="fidget" required>
+                <option value="" disabled selected>Choose a layout…</option>
+                <option>The Line — 4 in a row</option>
+                <option>The Cube — 2×2 block</option>
+                <option>The Zig — offset step</option>
+                <option>The Zag — mirrored step</option>
+                <option>The Hook — L shape</option>
+                <option>The Hook (Mirrored) — J shape</option>
+              </select>
+            </label>
+            <label>
+              Quantity
+              <input type="number" name="quantity" min="1" value="1" required />
+            </label>
+          </div>
+
+          <div class="form-row">
+            <label>
+              Switch feel
+              <select name="switch_feel" required>
+                <option value="" disabled selected>Pick a feel…</option>
+                <option>Clicky</option>
+                <option>Tactile</option>
+                <option>Linear</option>
+                <option>Surprise me</option>
+              </select>
+            </label>
+            <label>
+              Case color
+              <input type="text" name="case_color" placeholder="e.g. purple, black, glow…" />
+            </label>
+          </div>
+
           <label>
-            Message
-            <textarea name="message" rows="5" required></textarea>
+            Shipping address
+            <textarea name="shipping_address" rows="3" required placeholder="Street, city, state/region, postal code, country"></textarea>
           </label>
-          <button type="submit" class="btn btn-primary">Send message</button>
-          <p class="fineprint">Replace the form action with your own Formspree, Getform, or email endpoint before going live.</p>
+
+          <label>
+            Notes <span class="optional">(optional)</span>
+            <textarea name="notes" rows="3" placeholder="Custom keycap legends, bulk/wholesale, questions…"></textarea>
+          </label>
+
+          <!-- Formspree settings: subject line + spam honeypot -->
+          <input type="hidden" name="_subject" value="New Cappy Fidgets order" />
+          <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+          <button type="submit" class="btn btn-primary">Submit order</button>
+          <p class="fineprint">Replace <code>your-id-here</code> in the form action with your real Formspree form ID before going live.</p>
         </form>
       </div>
     </section>

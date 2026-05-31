@@ -329,7 +329,7 @@ h2 { font-size: clamp(1.7rem, 3.5vw, 2.5rem); letter-spacing: -0.01em; }
 .contact-form { display: flex; flex-direction: column; gap: 1.1rem; }
 .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1.1rem; }
 .contact-form label { display: flex; flex-direction: column; gap: 0.4rem; font-weight: 600; font-size: 0.95rem; }
-.contact-form input, .contact-form textarea {
+.contact-form input, .contact-form textarea, .contact-form select {
   font: inherit;
   padding: 0.8rem 1rem;
   border-radius: 10px;
@@ -337,10 +337,19 @@ h2 { font-size: clamp(1.7rem, 3.5vw, 2.5rem); letter-spacing: -0.01em; }
   background: var(--surface);
   color: var(--text);
   resize: vertical;
+  width: 100%;
 }
-.contact-form input:focus, .contact-form textarea:focus {
+.contact-form select { cursor: pointer; }
+.contact-form input:focus, .contact-form textarea:focus, .contact-form select:focus {
   outline: 2px solid var(--primary-2);
   border-color: transparent;
+}
+.contact-form .optional { color: var(--muted); font-weight: 400; }
+.fineprint code {
+  background: var(--surface);
+  padding: 0.1rem 0.4rem;
+  border-radius: 5px;
+  border: 1px solid var(--line);
 }
 .contact-form .btn { align-self: flex-start; }
 
