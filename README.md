@@ -30,8 +30,8 @@ Submit it once yourself to confirm the address with Formspree, then submissions
 show up in your Formspree dashboard and inbox.
 
 The form includes a `_subject` line and a `_gotcha` honeypot for spam protection.
-Fields collected: name, email, fidget layout, quantity, switch feel, case color,
-shipping address, and notes.
+Fields collected: name, email, fidget layout, quantity, case color, shipping
+address, and notes.
 
 ## Run locally
 
