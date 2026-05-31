@@ -22,21 +22,16 @@ deploy on **GitHub Pages**.
 Open `script.js` and edit the `products` array near the top — name, feel,
 description, price, tag, and colors. The shop grid rebuilds automatically.
 
-## Hook up the order form (Formspree)
+## Order form (Formspree)
 
-The order form in the `#contact` section of `index.html` is built for
-[Formspree](https://formspree.io):
+The order form in the `#contact` section of `index.html` posts to the live
+[Formspree](https://formspree.io) endpoint `https://formspree.io/f/xwvzjqev`.
+Submit it once yourself to confirm the address with Formspree, then submissions
+show up in your Formspree dashboard and inbox.
 
-1. Create a free Formspree account and a new form; copy its form ID.
-2. In `index.html`, replace `your-id-here` in the form action:
-   ```html
-   <form class="contact-form" action="https://formspree.io/f/your-id-here" method="POST">
-   ```
-3. Submit the form once yourself to confirm the address with Formspree.
-
-The form already includes a `_subject` line and a `_gotcha` honeypot for spam
-protection. Fields collected: name, email, fidget layout, quantity, switch feel,
-case color, shipping address, and notes.
+The form includes a `_subject` line and a `_gotcha` honeypot for spam protection.
+Fields collected: name, email, fidget layout, quantity, switch feel, case color,
+shipping address, and notes.
 
 ## Run locally
 
